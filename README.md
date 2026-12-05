@@ -103,7 +103,8 @@ Use GitHub Issues for reproducible bugs and GitHub Discussions for usage questio
 ## Support the project
 
 If SkyPath helps you learn or teach drone camera moves, you can support its
-development on [Ko-fi](https://ko-fi.com/alzin). Support is optional and buys
+development on [Ko-fi](https://ko-fi.com/alzin),
+[PayPal](https://paypal.me/ghaithalzin) or [card via Stripe](https://buy.stripe.com/9B6bJ2e9Deue0PT7nN7N600). Support is optional and buys
 no priority on issues or pull requests.
 
 ## Acknowledgments
