@@ -100,6 +100,12 @@ The test command validates the HTML, compile-checks the inline JavaScript, verif
 
 Use GitHub Issues for reproducible bugs and GitHub Discussions for usage questions and ideas. Please report security concerns privately as described in [SECURITY.md](SECURITY.md).
 
+## Support the project
+
+If SkyPath helps you learn or teach drone camera moves, you can support its
+development on [Ko-fi](https://ko-fi.com/alzin). Support is optional and buys
+no priority on issues or pull requests.
+
 ## Acknowledgments
 
 - [Three.js](https://threejs.org/) powers the WebGL rendering and is loaded from cdnjs at pinned release r128 with Subresource Integrity.
